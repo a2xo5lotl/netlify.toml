@@ -1,0 +1,5 @@
+[[redirects]]
+from = "/*"
+to = "https://kemonomichi-meisei.netlify.app/:splat"
+status = 301
+force = true
